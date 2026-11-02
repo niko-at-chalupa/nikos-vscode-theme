@@ -1,0 +1,22 @@
+{
+  "name": "nikos-vscode-theme",
+  "displayName": "Niko's VSCode Theme",
+  "description": "My copilot limits just reset. You know where these colours come from.",
+  "version": "1.0.0",
+  "publisher": "niko",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Niko's VSCode Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nikos-vscode-theme-color-theme.json"
+      }
+    ]
+  }
+}
