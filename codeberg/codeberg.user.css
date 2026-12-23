@@ -1,0 +1,170 @@
+/* ==UserStyle==
+@name         Niko's Codeberg
+@namespace    github.com/niko-at-chalupa
+@version      1.0.0
+@description  Codeberg in the colours of Niko's VSCode Theme
+@author       niko-at-chalupa
+==/UserStyle== */
+
+@-moz-document domain("codeberg.org") {
+  :root {
+    color-scheme: dark !important;
+    --is-dark-theme: true !important;
+
+    /* accent */
+    --color-primary: #AE84CF !important;
+    --color-primary-contrast: #151217 !important;
+    --color-primary-hover: #C6A7DF !important;
+    --color-accent: #AE84CF !important;
+    --color-small-accent: #7866A3 !important;
+    --color-primary-dark-1: color-mix(in srgb, #AE84CF 90%, #FFFFFF) !important;
+    --color-primary-light-1: color-mix(in srgb, #AE84CF 90%, #151217) !important;
+    --color-primary-dark-2: color-mix(in srgb, #AE84CF 80%, #FFFFFF) !important;
+    --color-primary-light-2: color-mix(in srgb, #AE84CF 80%, #151217) !important;
+    --color-primary-dark-3: color-mix(in srgb, #AE84CF 70%, #FFFFFF) !important;
+    --color-primary-light-3: color-mix(in srgb, #AE84CF 70%, #151217) !important;
+    --color-primary-dark-4: color-mix(in srgb, #AE84CF 60%, #FFFFFF) !important;
+    --color-primary-light-4: color-mix(in srgb, #AE84CF 60%, #151217) !important;
+    --color-primary-dark-5: color-mix(in srgb, #AE84CF 50%, #FFFFFF) !important;
+    --color-primary-light-5: color-mix(in srgb, #AE84CF 50%, #151217) !important;
+    --color-primary-dark-6: color-mix(in srgb, #AE84CF 40%, #FFFFFF) !important;
+    --color-primary-light-6: color-mix(in srgb, #AE84CF 40%, #151217) !important;
+    --color-primary-dark-7: color-mix(in srgb, #AE84CF 30%, #FFFFFF) !important;
+    --color-primary-light-7: color-mix(in srgb, #AE84CF 30%, #151217) !important;
+    --color-primary-alpha-10: color-mix(in srgb, #AE84CF 10%, transparent) !important;
+    --color-primary-alpha-20: color-mix(in srgb, #AE84CF 20%, transparent) !important;
+    --color-primary-alpha-30: color-mix(in srgb, #AE84CF 30%, transparent) !important;
+    --color-primary-alpha-40: color-mix(in srgb, #AE84CF 40%, transparent) !important;
+    --color-primary-alpha-50: color-mix(in srgb, #AE84CF 50%, transparent) !important;
+    --color-primary-alpha-60: color-mix(in srgb, #AE84CF 60%, transparent) !important;
+    --color-primary-alpha-70: color-mix(in srgb, #AE84CF 70%, transparent) !important;
+    --color-primary-alpha-80: color-mix(in srgb, #AE84CF 80%, transparent) !important;
+    --color-primary-alpha-90: color-mix(in srgb, #AE84CF 90%, transparent) !important;
+
+    /* borders and secondary surfaces */
+    --color-secondary: #2C2D38 !important;
+    --color-secondary-dark-1: color-mix(in srgb, #2C2D38 93%, #655E76) !important;
+    --color-secondary-dark-2: color-mix(in srgb, #2C2D38 86%, #655E76) !important;
+    --color-secondary-dark-3: color-mix(in srgb, #2C2D38 79%, #655E76) !important;
+    --color-secondary-dark-4: color-mix(in srgb, #2C2D38 72%, #655E76) !important;
+    --color-secondary-dark-5: color-mix(in srgb, #2C2D38 65%, #655E76) !important;
+    --color-secondary-dark-6: color-mix(in srgb, #2C2D38 58%, #655E76) !important;
+    --color-secondary-dark-7: color-mix(in srgb, #2C2D38 51%, #655E76) !important;
+    --color-secondary-dark-8: color-mix(in srgb, #2C2D38 44%, #655E76) !important;
+    --color-secondary-dark-9: color-mix(in srgb, #2C2D38 37%, #655E76) !important;
+    --color-secondary-dark-10: color-mix(in srgb, #2C2D38 30%, #655E76) !important;
+    --color-secondary-dark-11: color-mix(in srgb, #2C2D38 23%, #655E76) !important;
+    --color-secondary-dark-12: color-mix(in srgb, #2C2D38 16%, #655E76) !important;
+    --color-secondary-dark-13: color-mix(in srgb, #2C2D38 10%, #655E76) !important;
+    --color-secondary-light-1: color-mix(in srgb, #2C2D38 80%, #151217) !important;
+    --color-secondary-light-2: color-mix(in srgb, #2C2D38 60%, #151217) !important;
+    --color-secondary-light-3: color-mix(in srgb, #2C2D38 40%, #151217) !important;
+    --color-secondary-light-4: color-mix(in srgb, #2C2D38 20%, #151217) !important;
+    --color-secondary-alpha-10: color-mix(in srgb, #2C2D38 10%, transparent) !important;
+    --color-secondary-alpha-20: color-mix(in srgb, #2C2D38 20%, transparent) !important;
+    --color-secondary-alpha-30: color-mix(in srgb, #2C2D38 30%, transparent) !important;
+    --color-secondary-alpha-40: color-mix(in srgb, #2C2D38 40%, transparent) !important;
+    --color-secondary-alpha-50: color-mix(in srgb, #2C2D38 50%, transparent) !important;
+    --color-secondary-alpha-60: color-mix(in srgb, #2C2D38 60%, transparent) !important;
+    --color-secondary-alpha-70: color-mix(in srgb, #2C2D38 70%, transparent) !important;
+    --color-secondary-alpha-80: color-mix(in srgb, #2C2D38 80%, transparent) !important;
+    --color-secondary-alpha-90: color-mix(in srgb, #2C2D38 90%, transparent) !important;
+    --color-secondary-bg: #2A1F2E !important;
+
+    /* surfaces */
+    --color-body: #151217 !important;
+    --color-box-header: #2A1F2E !important;
+    --color-box-body: #201A22 !important;
+    --color-box-body-highlight: #2A1F2E !important;
+    --color-footer: #151217 !important;
+    --color-nav-bg: #151217 !important;
+    --color-navbar: #151217 !important;
+    --color-header-wrapper: #201A22 !important;
+    --color-menu: #2A1F2E !important;
+    --color-card: #201A22 !important;
+    --color-timeline: #2C2D38 !important;
+    --color-button: #2A1F2E !important;
+    --color-code-bg: #151217 !important;
+    --color-code-sidebar-bg: #201A22 !important;
+    --color-tooltip-bg: #2A1F2E !important;
+    --color-input-background: #201A22 !important;
+    --color-input-toggle-background: #2A1F2E !important;
+    --color-markup-code-block: #201A22 !important;
+    --color-markup-code-inline: #201A22 !important;
+    --color-project-board-bg: #201A22 !important;
+    --color-expand-button: #382C3D !important;
+    --color-light: color-mix(in srgb, #2A1F2E 60%, transparent) !important;
+    --color-hover: #2A1F2E !important;
+    --color-nav-hover-bg: #2A1F2E !important;
+    --color-active: #382C3D !important;
+    --color-active-line: #201A22 !important;
+    --color-highlight-bg: color-mix(in srgb, #7866A3 27%, transparent) !important;
+    --color-selection-bg: #7866A3 !important;
+    --color-markup-table-row: color-mix(in srgb, #FFFFFF 3%, transparent) !important;
+    --color-reaction-bg: color-mix(in srgb, #FFFFFF 7%, transparent) !important;
+    --color-reaction-active-bg: color-mix(in srgb, #AE84CF 40%, transparent) !important;
+
+    /* text and lines */
+    --color-text: #FFFFFF !important;
+    --color-text-dark: #FFFFFF !important;
+    --color-text-light: #A99FB3 !important;
+    --color-text-light-1: #A99FB3 !important;
+    --color-text-light-2: #A99FB3 !important;
+    --color-text-light-3: #655E76 !important;
+    --color-placeholder-text: #655E76 !important;
+    --color-input-text: #FFFFFF !important;
+    --color-tooltip-text: #FFFFFF !important;
+    --color-caret: #AE84CF !important;
+    --color-input-border: #2C2D38 !important;
+    --color-input-border-hover: #7866A3 !important;
+    --color-light-border: #2C2D38 !important;
+
+    /* status colours, kept inside the theme's purples and pink */
+    --color-red: #EDAECB !important;
+    --color-orange: #EDAECB !important;
+    --color-yellow: #C6A7DF !important;
+    --color-olive: #AE84CF !important;
+    --color-green: #AE84CF !important;
+    --color-teal: #A99FB3 !important;
+    --color-blue: #7866A3 !important;
+    --color-violet: #7866A3 !important;
+    --color-purple: #AE84CF !important;
+    --color-pink: #EDAECB !important;
+    --color-git: #EDAECB !important;
+    --color-error-text: #EDAECB !important;
+    --color-error-border: #EDAECB !important;
+    --color-error-bg: #382C35 !important;
+    --color-warning-text: #C6A7DF !important;
+    --color-warning-border: #AE84CF !important;
+    --color-warning-bg: #382C35 !important;
+    --color-success-text: #C6A7DF !important;
+    --color-success-border: #AE84CF !important;
+    --color-success-bg: #2A1F2E !important;
+    --color-info-text: #FFFFFF !important;
+    --color-info-border: #7866A3 !important;
+    --color-info-bg: #2A1F2E !important;
+    --color-diff-added-row-bg: color-mix(in srgb, #AE84CF 9%, transparent) !important;
+    --color-diff-added-word-bg: color-mix(in srgb, #AE84CF 28%, transparent) !important;
+    --color-diff-added-row-border: color-mix(in srgb, #AE84CF 20%, transparent) !important;
+    --color-diff-removed-row-bg: color-mix(in srgb, #EDAECB 9%, transparent) !important;
+    --color-diff-removed-word-bg: color-mix(in srgb, #EDAECB 28%, transparent) !important;
+    --color-diff-removed-row-border: color-mix(in srgb, #EDAECB 20%, transparent) !important;
+  }
+
+  ::selection { background: color-mix(in srgb, #7866A3 40%, transparent) !important; }
+
+  /* filled buttons */
+  .ui.primary.button, .ui.primary.buttons .button {
+    background: #7866A3 !important;
+    color: #FFFFFF !important;
+  }
+  .ui.primary.button:hover, .ui.primary.buttons .button:hover { background: #8D79B6 !important; }
+
+  /* syntax highlighting */
+  .chroma .c, .chroma .c1, .chroma .ch, .chroma .cm, .chroma .cs { color: #655E76 !important; font-style: italic; }
+  .chroma .k, .chroma .kd, .chroma .kn, .chroma .kp, .chroma .kr, .chroma .kc, .chroma .kt, .chroma .nt, .chroma .na, .chroma .py, .chroma .cp, .chroma .cpf { color: #AE84CF !important; }
+  .chroma .s, .chroma .s1, .chroma .s2, .chroma .sa, .chroma .sb, .chroma .sc, .chroma .sd, .chroma .dl, .chroma .sh, .chroma .si, .chroma .sx, .chroma .sr, .chroma .ss { color: #EDAECB !important; }
+  .chroma .m, .chroma .mb, .chroma .mf, .chroma .mh, .chroma .mi, .chroma .mo, .chroma .il, .chroma .se, .chroma .no, .chroma .nc, .chroma .ne, .chroma .nn { color: #C6A7DF !important; }
+  .chroma .o, .chroma .ow, .chroma .p { color: #A99FB3 !important; }
+  .chroma .n, .chroma .nb, .chroma .bp, .chroma .nf, .chroma .fm, .chroma .nv, .chroma .vc, .chroma .vg, .chroma .vi, .chroma .vm, .chroma .nx, .chroma .ni, .chroma .nl, .chroma .nd { color: #FFFFFF !important; }
+}
